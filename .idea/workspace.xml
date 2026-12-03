@@ -1,7 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="812a5e63-c78e-48a0-b4c1-6f5353d60a00" name="Changes" comment="" />
+    <list default="true" id="812a5e63-c78e-48a0-b4c1-6f5353d60a00" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/DATA/raw.csv" beforeDir="false" afterPath="$PROJECT_DIR$/DATA/raw.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/01 - Connecting and Creating Tables/W10T01_walkthrough.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/01 - Connecting and Creating Tables/examples/01_connect_and_create.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/01 - Connecting and Creating Tables/examples/02_data_types_and_schema.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/02 - Inserting and Querying/W10T02_walkthrough.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/02 - Inserting and Querying/examples/01_insert_and_select.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/02 - Inserting and Querying/examples/02_injection_filtering_sorting.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/02 - Inserting and Querying/examples/03_counting_and_grouping.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/03 - Updating, Deleting and the Safe Pattern/W10T03_walkthrough.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/03 - Updating, Deleting and the Safe Pattern/examples/01_update_and_delete.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/03 - Updating, Deleting and the Safe Pattern/examples/02_the_with_pattern.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/04 - Migrating Real Data In/W10T04_walkthrough.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/04 - Migrating Real Data In/examples/01_migrating_the_dataset.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/04 - Migrating Real Data In/examples/02_migrating_the_users_file.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/04 - Migrating Real Data In/examples/03_rowid_and_table_info.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/05 - Splitting Code into a Package/W10T05_walkthrough.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/05 - Splitting Code into a Package/examples/01_a_tiny_package/run.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/05 - Splitting Code into a Package/examples/01_a_tiny_package/tiny_app/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/05 - Splitting Code into a Package/examples/01_a_tiny_package/tiny_app/db.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/05 - Splitting Code into a Package/examples/01_a_tiny_package/tiny_app/pets.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/05 - Splitting Code into a Package/examples/01_a_tiny_package/tiny_app/schema.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/05 - Splitting Code into a Package/examples/02_import_errors.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/DEMO/project/DATA/raw.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/DEMO/project/app_model/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/DEMO/project/app_model/db.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/DEMO/project/app_model/records.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/DEMO/project/app_model/schema.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/DEMO/project/app_model/users.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/DEMO/project/fetch_data.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/DEMO/project/load_data.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/LAB/W10_Lab.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/LAB/W10_SQL_Basics.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/LAB/app_model/DATA/app.db" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/LAB/app_model/app_model/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/LAB/app_model/app_model/db.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/LAB/app_model/app_model/records.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/LAB/app_model/app_model/schema.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/LAB/app_model/app_model/session.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/LAB/app_model/app_model/users.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/LAB/app_model/main.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/LAB/app_model/pages/1_Data.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/LAB/app_model/pages/2_Dashboard.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/LAB/app_model/pages/3_Manage.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/LAB/mydb.sqlite" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 10 - SQL, Properly/Week 10 - SQL, Properly/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 11 - Streamlit Dashboard/Week 11 - Streamlit Dashboard/LAB/W11_Lab.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Week 11 - Streamlit Dashboard/Week 11 - Streamlit Dashboard/LAB/W11_Lab.ipynb" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -10,10 +57,10 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "customColor": "",
-  "associatedIndex": 1
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 1
+}</component>
   <component name="ProjectId" id="3Mhccawsf97lDjn1vG1VtlVXxQ5" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -23,7 +70,7 @@
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "Merging main"
+    "git-widget-placeholder": "main"
   }
 }]]></component>
   <component name="SharedIndexes">
