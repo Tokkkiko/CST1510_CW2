@@ -19,13 +19,28 @@ def create_user_table(conn):
             profile_picture      BLOB,
             security_question    TEXT,
             security_answer_hash TEXT,
-            twofA_secret          TEXT,
-            twofA_enabled         INTEGER DEFAULT 0,
+            totp_secret           TEXT,
+            totp_enabled          INTEGER DEFAULT 0,
             failed_attempts      INTEGER DEFAULT 0,
             locked_until         TEXT,
             password_changed_at  TEXT,
             created_at           TEXT
         )''')
+    # Migrate databases created with the previous 2FA column names.
+    columns = {
+        row[1] for row in cur.execute("PRAGMA table_info(users)").fetchall()
+    }
+
+    if "twofA_secret" in columns and "totp_secret" not in columns:
+        cur.execute(
+            "ALTER TABLE users RENAME COLUMN twofA_secret TO totp_secret"
+        )
+
+    if "twofA_enabled" in columns and "totp_enabled" not in columns:
+        cur.execute(
+            "ALTER TABLE users RENAME COLUMN twofA_enabled TO totp_enabled"
+        )
+
     cur.execute('''
         CREATE TABLE IF NOT EXISTS password_history (
             id            INTEGER PRIMARY KEY AUTOINCREMENT,

@@ -5,14 +5,12 @@ generate_hash and is_valid_hash are the Week 9 functions, unchanged.
 register_user and login_user keep the same shape: they return (True or False, message).
 """
 
-import sqlite3
-
-import bcrypt
-
 import hashlib
 import re
 import secrets
 import sqlite3
+
+import bcrypt
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
