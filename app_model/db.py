@@ -1,3 +1,7 @@
+"""
+db.py - Week 10: how the rest of the project connects to the database.
+"""
+
 import sqlite3
 from pathlib import Path
 

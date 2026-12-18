@@ -1,3 +1,10 @@
+"""
+records.py - Week 10: your API data, stored in the 'records' table.
+
+The table is created from raw.csv, so its columns are whatever your data has.
+Each row can be found by its row_id (SQLite's built-in rowid).
+"""
+
 import pandas as pd
 
 TABLE = "records"

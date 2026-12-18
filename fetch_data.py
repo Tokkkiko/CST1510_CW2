@@ -21,7 +21,8 @@ RECORDS_KEY = "features"   # the list of earthquakes lives under this key
 RECORDS_KEY = "features"
 RENAME = {"properties_mag": "mag", "properties_place": "place", "properties_time": "time",
           "properties_magType": "mag_type", "properties_sig": "significance", "properties_tsunami": "tsunami"}
-KEEP = ["time", "place", "mag", "mag_type", "depth_km", "significance", "tsunami"]
+# KEEP = ["time", "place", "mag", "mag_type", "depth_km", "significance", "tsunami"]
+KEEP = ["time", "place", "mag", "mag_type", "latitude", "longitude", "depth_km", "significance", "tsunami"]
 MUST_HAVE = ["mag"]
 
 RAW_FILE = Path(__file__).parent / "DATA" / "raw.csv"
@@ -51,6 +52,11 @@ def tidy_data(df):
     # Extra cleaning for your own data can go here (the earthquake example in Step 5 shows two lines).
     df["depth_km"] = df["geometry_coordinates"].apply(lambda coords: coords[2])
     df["time"] = pd.to_datetime(df["time"], unit="ms").dt.strftime("%Y-%m-%d %H:%M:%S")
+    # I added a variable named region so the ai chatbot could answer where the largest and smallest earthquakes were
+    df['region'] = df['place'].str.split(',').str[-1].str.strip()
+    # I added longitude and latitude to show where on the globe the earthquakes happened
+    df["longitude"] = df["geometry_coordinates"].apply(lambda coords: coords[0])
+    df["latitude"] = df["geometry_coordinates"].apply(lambda coords: coords[1])
     df = df[KEEP]
     df = df.dropna(subset=MUST_HAVE)
     return df

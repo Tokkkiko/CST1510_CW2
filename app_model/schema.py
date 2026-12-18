@@ -1,12 +1,43 @@
+"""
+schema.py - Week 10: create the tables.
+"""
+
+
 def create_user_table(conn):
-    """Create the users table if it is not there yet."""
+    """Create the users, password_history and reset_codes tables if missing."""
     cur = conn.cursor()
-    cur.execute("""
+    cur.execute('''
         CREATE TABLE IF NOT EXISTS users (
+            id                   INTEGER PRIMARY KEY AUTOINCREMENT,
+            username             TEXT NOT NULL UNIQUE COLLATE NOCASE,
+            password_hash        TEXT NOT NULL,
+            role                 TEXT DEFAULT 'user',
+            email                TEXT UNIQUE COLLATE NOCASE,
+            phone                TEXT,
+            full_name            TEXT,
+            bio                  TEXT,
+            profile_picture      BLOB,
+            security_question    TEXT,
+            security_answer_hash TEXT,
+            twofA_secret          TEXT,
+            twofA_enabled         INTEGER DEFAULT 0,
+            failed_attempts      INTEGER DEFAULT 0,
+            locked_until         TEXT,
+            password_changed_at  TEXT,
+            created_at           TEXT
+        )''')
+    cur.execute('''
+        CREATE TABLE IF NOT EXISTS password_history (
             id            INTEGER PRIMARY KEY AUTOINCREMENT,
-            username      TEXT NOT NULL UNIQUE COLLATE NOCASE,
-            password_hash TEXT NOT NULL,
-            role          TEXT DEFAULT 'user'
-        )
-    """)
+            user_id       INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+            password_hash TEXT NOT NULL
+        )''')
+    cur.execute('''
+        CREATE TABLE IF NOT EXISTS reset_codes (
+            id         INTEGER PRIMARY KEY AUTOINCREMENT,
+            user_id    INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+            code_hash  TEXT NOT NULL,
+            expires_at TEXT NOT NULL,
+            used       INTEGER NOT NULL DEFAULT 0
+        )''')
     conn.commit()
