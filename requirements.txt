@@ -1,3 +1,10 @@
 streamlit
+pandas
+numpy
+requests
 bcrypt
 openai
+plotly
+pyotp
+qrcode[pil]
+pillow
