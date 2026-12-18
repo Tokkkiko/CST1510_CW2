@@ -88,7 +88,7 @@ def build_globe(shown, cells, geojson, tap, nearby, radius_km, show_heat, show_d
     return fig
 
 
-def _tapped_spot(state)
+def _tapped_spot(state):
     try:
         points = state["selection"]["points"]
     except (KeyError, TypeError):
